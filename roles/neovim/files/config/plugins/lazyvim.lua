@@ -71,6 +71,13 @@ return {
   {
     "snacks.nvim",
     opts = {
+      picker = {
+        sources = {
+          explorer = {
+            hidden = true,
+          },
+        },
+      },
       dashboard = {
         preset = {
           header = [[
